@@ -1,0 +1,5 @@
+.DS_Store
+uuid.txt
+__pycache__
+tmp.downloads.28.sqlitedb
+MobileGestalt/*
